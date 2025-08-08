@@ -1,0 +1,1 @@
+/mnt/c/Users/nagr225/.wezterm.lua
